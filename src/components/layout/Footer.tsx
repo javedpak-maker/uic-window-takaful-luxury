@@ -28,12 +28,23 @@ export const Footer: React.FC = () => {
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
             {/* Institutional Identity */}
             <div className="lg:col-span-4">
-              <div className="mb-3 font-arabic text-xl text-[#E6C775]">
-                {UIC_BRAND.arabicName}
+              <div className="mb-4 flex items-center gap-4">
+                <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl border border-[#E6C775]/70 bg-[#FFFDF9] p-2 shadow-[0_8px_24px_-6px_rgba(230,199,117,0.3)]">
+                  <img
+                    src="/tameem-logo.png"
+                    alt="Tameem — UIC Window Takaful Logo"
+                    className="h-full w-full object-contain"
+                  />
+                </div>
+                <div>
+                  <div className="font-arabic text-xl text-[#E6C775]">
+                    {UIC_BRAND.arabicName}
+                  </div>
+                  <h2 className="font-display text-2xl font-semibold tracking-wider text-[#FFFDF9]">
+                    {UIC_BRAND.name}
+                  </h2>
+                </div>
               </div>
-              <h2 className="font-display text-2xl font-semibold tracking-wider text-[#FFFDF9]">
-                {UIC_BRAND.name}
-              </h2>
               <p className="mt-3 text-sm leading-relaxed text-[#F7F3EB]/75">
                 {UIC_BRAND.legalName}. {t(
                   'Delivering museum-grade institutional integrity and 100% Shariah-compliant Waqf-Wakalah mutual protection across Pakistan.',

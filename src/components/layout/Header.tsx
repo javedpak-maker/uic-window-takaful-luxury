@@ -88,28 +88,13 @@ export const Header: React.FC = () => {
           className="glass-emerald mx-auto flex max-w-7xl items-center justify-between rounded-2xl border border-[#C59B43]/35 px-4 py-3 shadow-[0_12px_40px_-10px_rgba(4,42,36,0.55)] sm:px-6"
         >
           {/* Brand Crest */}
-          <Link to="/" className="group flex items-center gap-3">
-            <div className="relative flex h-11 w-11 items-center justify-center rounded-xl border border-[#E6C775]/50 bg-[#042A24] shadow-inner">
-              <svg viewBox="0 0 44 44" className="h-8 w-8" fill="none" aria-hidden="true">
-                <rect
-                  x="10"
-                  y="10"
-                  width="24"
-                  height="24"
-                  stroke="#E6C775"
-                  strokeWidth="1.4"
-                />
-                <rect
-                  x="10"
-                  y="10"
-                  width="24"
-                  height="24"
-                  transform="rotate(45 22 22)"
-                  stroke="#C59B43"
-                  strokeWidth="1.4"
-                />
-                <circle cx="22" cy="22" r="5" fill="#E6C775" fillOpacity="0.88" />
-              </svg>
+          <Link to="/" className="group flex items-center gap-3.5">
+            <div className="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-[#E6C775]/75 bg-[#FFFDF9] p-1.5 shadow-[0_6px_20px_-4px_rgba(230,199,117,0.35)] transition-transform duration-300 group-hover:scale-105 sm:h-15 sm:w-15">
+              <img
+                src="/tameem-logo.png"
+                alt="Tameem — UIC Window Takaful Logo"
+                className="h-full w-full object-contain"
+              />
             </div>
             <div className="leading-tight">
               <div className="font-display text-base font-semibold tracking-wider text-[#FFFDF9] sm:text-lg">
